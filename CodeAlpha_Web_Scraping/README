@@ -1,0 +1,28 @@
+# CodeAlpha Task 1: Web Scraping Project
+
+Hello! This is my first project as a Data Analytics Intern at **CodeAlpha**. 
+
+In this task, I have created a Python script that automatically visits a website, collects data, and saves it into an Excel/CSV file.
+
+##  Website Used
+- **URL:** [http://books.toscrape.com/]
+- **Description:** A demo bookstore website used for practicing web scraping.
+
+##  Files in this Repository
+1. `scraper.py`: This is the main Python code that does all the work.
+2. `CodeAlpha_Books_Data.csv`: This is the final output file created by the code. It contains the names (Titles) and Prices of the books.
+
+## Tools & Libraries Used
+To run this project, we need Python and these 3 basic libraries:
+- `requests` (To connect with the website)
+- `beautifulsoup4` (To find titles and prices from HTML)
+- `pandas` (To save data into a CSV file)
+
+##  How to Run?
+1. Open your terminal or command prompt.
+2. Install the libraries:
+   ```bash
+   pip install requests beautifulsoup4 pandas
+
+##  Run the script:
+   python scraper.py
